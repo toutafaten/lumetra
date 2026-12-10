@@ -1,0 +1,20 @@
+/* Carte d'étudiant numérique Lumetra (dimensions en em : la taille se règle avec --cw) */
+.lc{--cw:min(460px,92vw);font-size:calc(var(--cw)/34);width:var(--cw);height:calc(var(--cw)/1.586);position:relative;overflow:hidden;border-radius:1.1em;background:#fff;box-shadow:0 8px 24px rgba(110,18,36,.22);color:#2b1b1f;font-family:"Segoe UI",Tahoma,Arial,sans-serif;flex:none;line-height:1.25;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.lc *{box-sizing:border-box}.lc small{color:inherit;display:block}
+.lc-top{position:absolute;inset:0 0 auto 0;height:27%;background:linear-gradient(105deg,#6E1224,#8B1A2F 65%,#B03450);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:.8em;padding:0 1.1em;border-bottom-right-radius:60% 1.4em}
+.lc-logo{display:flex;align-items:center;gap:.5em}.lc-logo>span{font-size:2.1em}.lc-logo b{font-size:1.75em;display:block;line-height:1}.lc-logo small{font-size:.6em;opacity:.9;display:block}
+.lc-title{font-size:.76em;border-inline-start:1px solid rgba(255,255,255,.5);padding-inline-start:.8em;flex:1}.lc-title b{font-size:1.15em;display:block}.lc-title i{opacity:.92}
+.lc-flag{display:flex;align-items:center;gap:.4em;background:rgba(255,255,255,.93);color:#8B1A2F;border-radius:2em;padding:.35em .8em;font-size:.68em;font-weight:700}.lc-flag svg{width:2em;height:1.35em;border-radius:.15em}
+.lc-body{position:absolute;inset:27% 0 17% 0;display:grid;grid-template-columns:23% 1fr 28%;gap:1em;padding:.7em 1.1em;align-items:center}
+.lc-photo{aspect-ratio:3/4;border-radius:.7em;overflow:hidden;background:#FBE9EC;border:.15em solid #8B1A2F;display:grid;place-items:center}.lc-photo img{width:100%;height:100%;object-fit:cover}.lc-photo svg{width:70%}
+.lc dl{margin:0;display:grid;gap:.1em;min-width:0}.lc dt{font-size:.6em;color:#7A6A6E}.lc dd{margin:0 0 .22em;font-size:.8em;font-weight:700;color:#2B1B4F;overflow-wrap:anywhere}
+.lc-qr{display:flex;flex-direction:column;gap:.35em;align-items:center}.lc-qr svg{width:100%;height:auto;border:.15em solid #8B1A2F;border-radius:.7em;padding:.1em;background:#fff}.lc-qr span{background:#8B1A2F;color:#fff;border-radius:.6em;font-size:.56em;font-weight:700;padding:.35em .5em;text-align:center;width:100%}
+.lc-foot{position:absolute;inset:auto 0 0 0;height:17%;background:linear-gradient(105deg,#6E1224,#8B1A2F 70%,#B03450);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 1.1em;border-top-left-radius:60% 1.2em}.lc-foot i{font-size:.7em;max-width:48%}
+.lc-ic{display:flex;gap:.9em}.lc-ic span{font-size:1.05em;text-align:center}.lc-ic small{display:block;font-size:.48em;white-space:nowrap}
+.lc.back{background:linear-gradient(160deg,#fff,#FBE9EC)}.lc.back .lc-top{height:21%}
+.lc-bk{position:absolute;inset:21% 0 0 0;padding:1em 1.6em;display:flex;flex-direction:column;justify-content:center;gap:.8em;text-align:center}.lc-bk p{font-style:italic;font-size:.88em;margin:0;color:#6E1224}
+.lc-bk .c3{display:flex;gap:.6em;justify-content:center;flex-wrap:wrap}.lc-bk .c3 span{background:#fff;border:1px solid #F0D9DE;border-radius:.8em;padding:.45em .8em;font-size:.68em;font-weight:600;color:#8B1A2F}.lc-bk small{font-size:.56em;color:#7A6A6E}
+.cardrow{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin:10px 0}.cwrap .ch{margin-bottom:6px}
+#cardprint{display:none}#cardprint .row{display:flex;gap:6mm;margin-bottom:6mm;break-inside:avoid}#cardprint .lc{--cw:85.6mm;box-shadow:none;border:.2mm solid #ddd}
+@page{size:A4;margin:10mm}
+@media print{body.pc>*:not(#cardprint){display:none!important}#cardprint{display:block!important}}
